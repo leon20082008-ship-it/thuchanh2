@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>TRƯỜNG THPT VĨNH CỬU</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: #f5f5f5;
+        }
+
+        .wrapper{
+            width: 85%;
+            margin: 20px auto;
+            background: white;
+            border: 3px solid #2ecc71;
+            border-radius: 15px;
+            padding: 25px;
+        }
+
+        .header{
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .logo img{
+            width: 80px;
+            margin-right: 15px;
+        }
+
+        .title{
+            flex: 1;
+            text-align: center;
+        }
+
+        .title h1{
+            color: blue;
+            margin-bottom: 5px;
+        }
+
+        .menu{
+    background: #0077cc;
+    border-radius: 25px;
+    padding: 10px 0;
+    margin-bottom: 25px;
+    overflow: visible;
+}
+
+        .menu > ul{
+            list-style: none;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .menu li{
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .menu-title{
+            color: white;
+            font-weight: bold;
+        }
+
+        .submenu{
+            display: none;
+            background: white;
+            color: black;
+            padding: 10px 15px;
+            border-radius: 8px;
+            width: 260px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.3);
+            list-style: none;
+            position: absolute;
+            top: 35px;
+            left: 0;
+            z-index: 1000;
+}
+        .submenu li{
+            color: black;          
+            font-weight: normal;
+            padding: 6px 0;
+            border-bottom: 1px solid #ddd;
+            line-height: 1.5;
+            text-align: left;
+}
+       .menu li{
+    position: relative;
+}
+
+.menu li:hover .submenu{
+    display: block;
+}
+
+        .content p{
+            text-indent: 10px;
+            margin-bottom: 15px;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        .content img{
+            display: block;
+            margin: 20px auto;
+            max-width: 70%;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="wrapper">
+    <div class="header">
+        <div class="logo">
+            <img src="https://v1.padlet.pics/3/image.webp?t=c_limit%2Cdpr_2%2Ch_503%2Cw_806&url=https%3A%2F%2Fu1.padletusercontent.com%2Fuploads%2Fpadlet-uploads-usc1%2F5093207150%2F54faa7078427d8a3f435774b37aafc72%2F_nh_2.png%3Fexpiry_token%3D5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8dmxJqYDvE2-MDbblcM-ZrVekXW99RReKkJFIoMoKio04hDUJmbp3nOiXZ_iRmDviLq-5H7uyE-U_PWlRKYSIo3Uw7OG2pli3NmbJ_UFghLnIoLjgkEAAHSxneeaDFsrJIh-L4qAmzbDNtBPd3Gmm5kuGQOu-HyDKq4eNXP_WPRg%3D%3D">
+        </div>
+
+        <div class="title">
+            <h1>TRƯỜNG THPT VĨNH CỬU</h1>
+            📍 Địa chỉ:
+            <a href="https://www.google.com/maps" target="_blank" style="color:#ffd966; text-decoration:none;">
+                Khu phố Phú Trạch, Phường Tân Triều, Tỉnh Đồng Nai
+            </a>
+        </div>
+    </div>
+
+    <div class="menu">
+        <ul>
+            <li>
+                <span class="menu-title">Toán – Tin</span>
+                <ul class="submenu">
+                    <li>Thầy Phạm Đình Hùng</li>
+                    <li>Cô Trần Hoàng Trang</li>
+                    <li>Cô Thân Thị Dung</li>
+                    <li>Cô Đinh Thị Hồng Giang</li>
+                    <li>Cô Phạm Thị Thủy</li>
+                    <li>Cô Nguyễn Thị Thanh Thúy</li>
+                </ul>
+            </li>
+
+            <li>
+                <span class="menu-title">Lý – Sinh – CN</span>
+                <ul class="submenu">
+                    <li>Cô Nguyễn Thị Minh Thơ</li>
+                    <li>Cô Huỳnh Thị Lệ Tuyết</li>
+                    <li>Cô Thái Thị Kim An</li>
+                    <li>Cô Phạm Thị Lệ Quyên</li>
+                    <li>Thầy Nguyễn Lê Quốc Bảo</li>
+                    <li>Cô Nguyễn Thị Nguyệt Ánh</li>
+                </ul>
+            </li>
+
+            <li>
+                <span class="menu-title">Văn – Địa</span>
+                <ul class="submenu">
+                    <li>Cô Võ Nguyễn Huyền Linh</li>
+                    <li>Cô Nguyễn Mộng Bích</li>
+                    <li>Cô Nguyễn Thị Hồng Tin</li>
+                    <li>Thầy Lê Ngọc Ẩn</li>
+                    <li>Cô Tống Thị Cúc</li>
+                </ul>
+            </li>
+
+            <li>
+                <span class="menu-title">Tiếng Anh</span>
+                <ul class="submenu">
+                    <li>Thầy Mạch Văn Cho</li>
+                    <li>Cô Vũ Thị Thanh Thủy</li>
+                    <li>Cô Phạm Linh Trang</li>
+                    <li>Cô Phan Hồng Nhung</li>
+                    <li>Cô Lê Thị Hồng Nhung</li>
+                    <li>Cô Huỳnh Thị Thanh Thủy</li>
+                </ul>
+            </li>
+
+            <li>
+                <span class="menu-title">Sử – Hóa</span>
+                <ul class="submenu">
+                    <li>Cô Vũ Thị Ngọc Ánh</li>
+                    <li>Cô Trương Thị Thanh Vân</li>
+                    <li>Cô Phạm Thị Bích Hòa</li>
+                    <li>Cô Lê Thị Hạnh</li>
+                    <li>Cô Trương Thị Thanh Thảo</li>
+                    <li>Cô Lương Thị Thủy</li>
+                </ul>
+            </li>
+
+            <li>
+                <span class="menu-title">GDKTPL – GDQP – GDTC</span>
+                <ul class="submenu">
+                    <li>Thầy Trần Sơn Hùng</li>
+                    <li>Trần Minh Tuấn</li>
+                    <li>Thầy Hồng Thái Tôn</li>
+                    <li>Thầy Mai Quốc Định</li>
+                    <li>Cô Lê Nguyệt Ánh</li>
+                    <li>Cô Nguyễn Thị Minh Hải</li>
+                    <li>Cô Trịnh Thị Hương</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <div class="content">
+        <p>
+            Trường THPT Vĩnh Cửu là một trong những cơ sở giáo dục có truyền thống dạy tốt – học tốt
+            trên địa bàn huyện Vĩnh Cửu.
+        </p>
+
+        <img src="https://thptvinhcuu.com/thumb/400x250/1/2025-2026/50_nm/VC-0107.jpg">
+
+        <p>
+            Mục tiêu của nhà trường là xây dựng môi trường học tập thân thiện, hiện đại,
+            giúp học sinh phát triển toàn diện.
+        </p>
+    </div>
+</div>
+
+</body>
+</html>
